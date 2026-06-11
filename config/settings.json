@@ -1,0 +1,24 @@
+{
+    "browser": {
+        "headless": false,
+        "slow_mo": 50
+    },
+    "delays": {
+        "between_comments_min": 45,
+        "between_comments_max": 120,
+        "between_accounts_min": 60,
+        "between_accounts_max": 180,
+        "page_load_wait": 15,
+        "after_login_min": 5,
+        "after_login_max": 15
+    },
+    "limits": {
+        "max_comments_per_account": 10,
+        "max_retries": 3
+    },
+    "typing": {
+        "min_delay_ms": 50,
+        "max_delay_ms": 200,
+        "mistake_probability": 0.03
+    }
+}

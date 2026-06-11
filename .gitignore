@@ -1,6 +1,15 @@
+# ===== Ignored Files =====
 chromedriver.exe
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Environment & Secrets
 .env
+
+# Sessions (contain auth cookies - NEVER commit)
+sessions/
+
+# Logs
+logs/

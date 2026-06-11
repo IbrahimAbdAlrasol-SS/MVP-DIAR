@@ -1,0 +1,11 @@
+{
+    "accounts": [
+        {
+            "username": "user",
+            "password": "password",
+            "proxy": null,
+            "enabled": true
+        }
+    ],
+    "_comment": "اضف حساباتك هنا - كل حساب يحتاج proxy خاص للأمان"
+}
