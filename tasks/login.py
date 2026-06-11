@@ -89,14 +89,14 @@ def _fresh_login(page: Page, username: str, password: str) -> bool:
         page.goto("https://www.instagram.com/accounts/login/", wait_until="domcontentloaded")
 
         # Wait for login form
-        page.wait_for_selector('input[name="username"]', timeout=ELEMENT_TIMEOUT)
+        page.wait_for_selector('input[type="text"]', state="visible", timeout=ELEMENT_TIMEOUT)
         random_pause(1, 3)
 
         # --- Simulate reading the page ---
         simulate_reading(page, 1, 3)
 
         # --- Type username (human-like) ---
-        human_type(page, 'input[name="username"]', username)
+        human_type(page, 'input[type="text"]', username)
         random_pause(0.5, 1.5)
 
         # --- Type password (human-like) ---
